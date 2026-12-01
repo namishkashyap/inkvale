@@ -1,0 +1,5 @@
+node_modules/
+dist/
+*.log
+_tools/artshot.mjs
+_tools/artsheet.mjs

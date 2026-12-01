@@ -1,0 +1,364 @@
+{
+  "products": [
+    {
+      "slug": "b200-batch-coder",
+      "title": "B200 Inline Batch Coder for Moving Lines | Inkvale",
+      "desc": "The B200 prints batch, LOT and expiry codes on cartons, bottles and pouches at line speed, with encoder sync, a 7-inch touchscreen and a closed ink loop.",
+      "h1": "B200 Inline Batch Coder",
+      "cat": "Coding Machine",
+      "priceNote": "Price depends on line speed, print height and mounting.",
+      "image": "/assets/img/product-b200-batch-coder.svg",
+      "details": "<p>The B200 is the coder you fit when every pack on a moving line needs a clean batch, date or LOT code. It mounts beside the conveyor, reads line speed from an encoder and prints in the same spot on each carton, bottle or pouch as it passes. Once a job is loaded, nobody needs to stand at the line.</p>\n<p>We designed it for plants that run long shifts and change products often. Messages are built on a 7-inch touchscreen, saved, and recalled in a few taps. Dates and counters update on their own, so the code on the last pack of the night is as correct as the first one in the morning.</p>\n<h2>How it works</h2>\n<p>A photo sensor detects each product as it reaches the print head. The encoder tells the controller how fast the belt is moving, and the B200 adjusts its print timing to match. Character width stays steady when the line speeds up, slows down, or stops and restarts.</p>\n<p>Ink moves in a closed loop between the reservoir and the head. The circuit is sealed against air and dust, which limits evaporation and keeps viscosity stable through the day. The controller tracks ink level and head status and warns the operator well before supply runs low, so a refill is a planned task and not a line stop.</p>\n<h2>Key features</h2>\n<ul>\n<li><strong>Encoder sync</strong> keeps character spacing even at changing line speeds.</li>\n<li><strong>7-inch touchscreen</strong> with a live preview of the code before it prints.</li>\n<li><strong>Auto-updating fields</strong> for date, time, shift, best before offsets, batch and serial counters.</li>\n<li><strong>Closed-loop ink system</strong> that cuts waste and keeps print density consistent.</li>\n<li><strong>Barcodes and 2D matrix codes</strong> printed next to human-readable text.</li>\n<li><strong>Stainless steel bracket and housing</strong> that wipe down quickly in wash-down areas.</li>\n<li><strong>Line inputs and outputs</strong> for a reject unit, alarm beacon or stop signal.</li>\n</ul>\n<h2>Where it fits</h2>\n<p>The B200 suits food, beverage, personal care, pharma and chemical lines where product moves continuously. Typical jobs include LOT and EXP codes on folding cartons, MFG dates on bottle shoulders, and batch codes such as B:IV2611A on the side of flexible pouches. It can also print a retail price field when your packs need one.</p>\n<p>For low volumes or manual packing tables, the <a href=\"/products/h1-handheld-printer/\">H1 Handheld Inkjet Printer</a> is usually a better match. If you do not have a conveyor yet, the <a href=\"/products/c3-conveyor-coding-station/\">C3 Conveyor Coding Station</a> pairs a coder with a matched belt, sensor and encoder.</p>\n<h2>Specifications</h2>\n<table><tr><th>Specification</th><th>Value</th></tr><tr><td>Line speed</td><td>Up to 300 m/min, depending on message length</td></tr><tr><td>Print height</td><td>2 to 25 mm</td></tr><tr><td>Lines of text</td><td>1 to 5</td></tr><tr><td>Code types</td><td>Text, dates, counters, shift codes, logos, linear barcodes, 2D matrix codes</td></tr><tr><td>Interface</td><td>7-inch colour touchscreen</td></tr><tr><td>Stored messages</td><td>Up to 500</td></tr><tr><td>Ink system</td><td>Closed loop with level monitoring</td></tr><tr><td>Connectivity</td><td>Ethernet, USB, encoder and sensor inputs, alarm output</td></tr><tr><td>Housing</td><td>Stainless steel, splash resistant</td></tr><tr><td>Power</td><td>100 to 240 V AC, 50/60 Hz</td></tr></table>\n<h2>What's included</h2>\n<ul>\n<li>B200 controller with touchscreen</li>\n<li>Print head with 3 m umbilical cable</li>\n<li>Adjustable stainless mounting bracket</li>\n<li>Photo sensor and shaft encoder</li>\n<li>Starter ink, cleaning fluid and wipes</li>\n<li>On-site installation, first job setup and operator training</li>\n</ul>\n<p>Every B200 is run on our test conveyor with your sample packs before it ships, so you see the real code before the machine reaches your floor.</p>\n<p><a href=\"/contact-us/\">Request a sample print</a></p>",
+      "moreTitle": "Built for full shifts, not short demos",
+      "more": "<p>Most coding problems show up in hour six, not minute one. Ink thickens, a sensor drifts, an operator loads the wrong date. The B200 is set up to catch those issues early, with ink monitoring, locked message templates and a clear alarm when something needs attention.</p>\n<p>Changeovers are just as plain. Pick the next product from the stored list, check the preview and press start. Most teams are comfortable with it after one shift of training.</p>",
+      "quote": "Send us your line speed, pack type and a sample code, and we will return a quote with a test print on your own packs.",
+      "why": [
+        {
+          "t": "Tested on your packs",
+          "d": "We print on your actual cartons or pouches before quoting, so there are no surprises at install."
+        },
+        {
+          "t": "Installed by us",
+          "d": "Our technicians mount, wire and set up the first jobs on your line."
+        },
+        {
+          "t": "Spares kept in stock",
+          "d": "Common heads, sensors and filters are held on our shelves for quick dispatch."
+        },
+        {
+          "t": "Operator training",
+          "d": "Every install includes hands-on training for line operators and shift leads."
+        },
+        {
+          "t": "One contact",
+          "d": "The same engineer handles your setup, service visits and ink orders."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "What surfaces can the B200 print on?",
+          "a": "Coated and uncoated cartons, plastic bottles, film pouches and labels. We match the ink to your material after a test print."
+        },
+        {
+          "q": "Will it slow my line down?",
+          "a": "No. The B200 follows the line speed through its encoder and prints up to 300 m/min, depending on how long the message is."
+        },
+        {
+          "q": "Can it connect to our production system?",
+          "a": "Yes. It accepts messages and counters over Ethernet and can send status signals back to a line controller."
+        },
+        {
+          "q": "How often does it need maintenance?",
+          "a": "Daily wipe-downs take a couple of minutes. We recommend a full service visit once or twice a year, depending on hours run."
+        },
+        {
+          "q": "Do you offer a conveyor with it?",
+          "a": "Yes. See the <a href=\"/products/c3-conveyor-coding-station/\">C3 Conveyor Coding Station</a>, which arrives as one tested unit."
+        }
+      ]
+    },
+    {
+      "slug": "h1-handheld-printer",
+      "title": "H1 Handheld Inkjet Printer for Spot Coding | Inkvale",
+      "desc": "A portable thermal inkjet printer for cartons, sacks, cables and timber. Touchscreen setup, logos, text and barcodes, with print heights from 2 to 18 mm.",
+      "h1": "H1 Handheld Inkjet Printer",
+      "cat": "Handheld Printer",
+      "priceNote": "Price varies with ink type and accessory pack.",
+      "image": "/assets/img/product-h1-handheld-printer.svg",
+      "details": "<p>The H1 is a handheld thermal inkjet printer for work that does not sit on a conveyor. Load a message on the touchscreen, place the printer against the surface and roll it across. It prints text, dates, logos and barcodes wherever you need them, from a carton on a pallet to a length of pipe on the floor.</p>\n<p>It weighs about as much as a full water bottle and runs a full shift on one charge. There is no setup beyond charging and clicking in a cartridge, which makes it a practical first coder for small plants and a useful backup for larger ones.</p>\n<h2>How it works</h2>\n<p>The H1 uses a sealed thermal inkjet cartridge. Tiny heaters behind each nozzle flash ink into droplets, firing them onto the surface in a precise pattern. Rollers under the head measure how fast you move the printer, so the code stays the right width whether you push slowly or quickly.</p>\n<p>Because the ink and nozzles sit in one cartridge, a fresh cartridge means a fresh print head. There is no ink circuit to flush and nothing to clean except the nozzle plate.</p>\n<h3>Choosing an ink</h3>\n<p>Water-based cartridges give dense black codes on board, paper and bare wood, and they cost the least per print. Fast-dry solvent cartridges bond to film, plastic and painted metal in a few seconds. Pigmented inks in white or yellow show up on dark sacks and brown timber. We help you pick one after a test on your own material.</p>\n<h2>Key features</h2>\n<ul>\n<li><strong>Touchscreen editor</strong> for text, dates, counters and logos.</li>\n<li><strong>Print height from 2 to 18 mm</strong>, set per message.</li>\n<li><strong>Barcodes and 2D matrix codes</strong> for stock and traceability.</li>\n<li><strong>Roller speed sensing</strong> that keeps codes even at any hand speed.</li>\n<li><strong>Swap-in cartridges</strong> in water-based, fast-dry and pigmented inks.</li>\n<li><strong>Rechargeable battery</strong> that lasts a typical shift.</li>\n<li><strong>USB import</strong> for logos and message files.</li>\n</ul>\n<h2>Where it fits</h2>\n<p>Use the H1 on outer cartons before dispatch, woven or paper sacks, cable and hose, timber, plywood, pipe and building boards. It also handles one-off jobs such as reprinting a damaged label, marking returned stock or adding a LOT number to a pallet of mixed goods.</p>\n<p>If the same product passes the same point hundreds of times an hour, a fixed printer such as the <a href=\"/products/t4-inline-tij-printer/\">T4 Inline TIJ Printer</a> will save time. For very small runs with simple codes, the smaller <a href=\"/products/h0-mini-hand-coder/\">H0 Mini Hand Coder</a> may be enough.</p>\n<h2>Specifications</h2>\n<table><tr><th>Specification</th><th>Value</th></tr><tr><td>Print technology</td><td>Thermal inkjet, sealed cartridge</td></tr><tr><td>Print height</td><td>2 to 18 mm</td></tr><tr><td>Resolution</td><td>Up to 600 dpi</td></tr><tr><td>Lines of text</td><td>1 to 6</td></tr><tr><td>Code types</td><td>Text, dates, counters, logos, linear barcodes, 2D matrix codes</td></tr><tr><td>Display</td><td>4.3-inch colour touchscreen</td></tr><tr><td>Stored messages</td><td>Up to 100</td></tr><tr><td>Battery</td><td>Rechargeable lithium-ion, about 8 hours typical use</td></tr><tr><td>Weight</td><td>About 0.6 kg with cartridge</td></tr><tr><td>Data transfer</td><td>USB</td></tr></table>\n<h2>What's included</h2>\n<ul>\n<li>H1 printer with touchscreen</li>\n<li>Two rechargeable batteries and charger</li>\n<li>One ink cartridge matched to your surface</li>\n<li>Carry case and nozzle wipes</li>\n<li>Remote setup call and quick-start guide</li>\n</ul>\n<p><a href=\"/contact-us/\">Request a sample print</a></p>",
+      "moreTitle": "One printer, many surfaces",
+      "more": "<p>Most handheld problems come from the ink, not the printer. A water-based ink that looks perfect on kraft board will smear on coated film. We test your materials first and ship the H1 with the cartridge that suits them.</p>\n<p>If you code more than one material, keep a second cartridge type on hand. Swapping takes a few seconds and needs no tools.</p>",
+      "quote": "Tell us what you mark and how many items a day, and we will suggest the right ink and quote the H1 kit.",
+      "why": [
+        {
+          "t": "Ink matched first",
+          "d": "We test your surface and recommend a cartridge before you buy."
+        },
+        {
+          "t": "Ready out of box",
+          "d": "The H1 arrives charged, loaded with your first message and ready to print."
+        },
+        {
+          "t": "Cartridges on hand",
+          "d": "Popular ink types ship from stock so you are never left waiting."
+        },
+        {
+          "t": "Remote setup help",
+          "d": "A short video call walks your team through messages, logos and counters."
+        },
+        {
+          "t": "Simple repairs",
+          "d": "Batteries, rollers and screens are replaceable parts, not a whole new unit."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How long does a cartridge last?",
+          "a": "It depends on code size and density. A short two-line date code can run into tens of thousands of prints per cartridge."
+        },
+        {
+          "q": "Will it print on plastic or metal?",
+          "a": "Yes, with a fast-dry solvent cartridge. Water-based inks are best on paper, board and wood."
+        },
+        {
+          "q": "Can I print on curved items?",
+          "a": "Gentle curves such as large pipes work well. Tight curves are better suited to a fixed coder."
+        },
+        {
+          "q": "Does it need any training?",
+          "a": "Most people print their first code within minutes. We include a remote setup call for anything beyond the basics."
+        }
+      ]
+    },
+    {
+      "slug": "t4-inline-tij-printer",
+      "title": "T4 Inline TIJ Printer for Sharp, Scannable Codes | Inkvale",
+      "desc": "A fixed-mount thermal inkjet printer with swap-in cartridges. Crisp text, barcodes and 2D codes on cartons, blister packs and labels on slower lines.",
+      "h1": "T4 Inline TIJ Printer",
+      "cat": "Inkjet Printer",
+      "priceNote": "Price depends on head count and controller option.",
+      "image": "/assets/img/product-t4-inline-tij-printer.svg",
+      "details": "<p>The T4 is a fixed thermal inkjet printer for lines where code quality matters more than raw speed. It prints sharp text, barcodes and 2D matrix codes that scan the first time. Each print head is a sealed cartridge, so routine maintenance is a two-second swap.</p>\n<p>It mounts on the side or top of a conveyor, a labeller or a packing machine. A compact controller holds the messages and handles counters, dates and data from your line system.</p>\n<h2>How it works</h2>\n<p>Each T4 cartridge contains ink and a nozzle plate. When a product passes the trigger sensor, the controller fires the nozzles in sequence to build each character. The head sits a few millimetres from the surface. That short gap is what gives the T4 its crisp edges, and it is why the product should run close to the head on a stable guide.</p>\n<p>When a cartridge runs low, the controller warns the operator. They pull it out, click in a new one and carry on. There is no ink system to prime and no solvent to top up.</p>\n<h2>Key features</h2>\n<ul>\n<li><strong>Up to 600 dpi</strong> for small text and dense 2D codes.</li>\n<li><strong>Swap-in cartridges</strong> with no tools, priming or flushing.</li>\n<li><strong>One or two heads</strong> per controller for taller codes or two sides.</li>\n<li><strong>Variable data</strong> such as serial numbers sent from a line system.</li>\n<li><strong>Clean, quiet operation</strong> with no solvent smell.</li>\n<li><strong>Compact head</strong> that fits tight spaces on existing machines.</li>\n<li><strong>Low-ink warnings</strong> that give time to plan a cartridge change.</li>\n</ul>\n<h2>Where it fits</h2>\n<p>The T4 is a strong fit for cartons, folding boxes, paper bags, blister pack lidding, labels on a labeller and flat pouches. Pharma and personal care lines use it for LOT, MFG and EXP codes plus a 2D code for traceability. Food lines use it for best before dates and retail price fields on carton ends.</p>\n<p>On porous board, water-based cartridges dry almost instantly. On coated or non-porous surfaces we test a fast-dry cartridge first. For high-speed lines or very curved items, the <a href=\"/products/b200-batch-coder/\">B200 Inline Batch Coder</a> is often the better choice. To overprint label rolls before they reach the line, see the <a href=\"/products/r2-roll-rewinder/\">R2 Roll Rewinder</a>.</p>\n<h2>Specifications</h2>\n<table><tr><th>Specification</th><th>Value</th></tr><tr><td>Print technology</td><td>Thermal inkjet, sealed cartridge</td></tr><tr><td>Resolution</td><td>Up to 600 x 600 dpi</td></tr><tr><td>Print height</td><td>12.7 mm per head, up to 25.4 mm with two heads</td></tr><tr><td>Line speed</td><td>Up to 75 m/min at 300 dpi</td></tr><tr><td>Throw distance</td><td>1 to 3 mm recommended</td></tr><tr><td>Code types</td><td>Text, dates, counters, logos, linear barcodes, 2D matrix codes</td></tr><tr><td>Controller</td><td>5-inch touchscreen</td></tr><tr><td>Connectivity</td><td>Ethernet, USB, serial, trigger and encoder inputs</td></tr><tr><td>Power</td><td>100 to 240 V AC, 50/60 Hz</td></tr></table>\n<h2>What's included</h2>\n<ul>\n<li>T4 controller and one print head</li>\n<li>Mounting bracket with fine height adjustment</li>\n<li>Trigger sensor</li>\n<li>Two ink cartridges matched to your material</li>\n<li>Installation, setup of first messages and operator training</li>\n</ul>\n<p><a href=\"/contact-us/\">Request a sample print</a></p>",
+      "moreTitle": "Codes that scan on the first pass",
+      "more": "<p>A 2D code is only useful if it reads at every point in the supply chain. The T4 prints at a resolution that keeps module edges sharp, and we check scan grades on your packs during the sample stage.</p>\n<p>Because each cartridge is a new print head, quality does not drift as the head ages. When print gets light, a new cartridge brings it straight back.</p>",
+      "quote": "Share your pack, code layout and line speed, and we will quote the T4 with a scan-tested sample.",
+      "why": [
+        {
+          "t": "Scan-tested samples",
+          "d": "We check 2D code quality on your packs before you commit."
+        },
+        {
+          "t": "Fits existing machines",
+          "d": "Our team designs brackets that suit your labeller or conveyor."
+        },
+        {
+          "t": "Cartridges from stock",
+          "d": "Common ink types are held ready so reorders ship quickly."
+        },
+        {
+          "t": "Line data support",
+          "d": "We help connect serial numbers and job data from your line system."
+        },
+        {
+          "t": "Clear running costs",
+          "d": "You get a cost-per-code estimate based on your real message."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How close does the product need to be?",
+          "a": "Ideally 1 to 3 mm from the head. We supply guides to keep the product at a steady distance."
+        },
+        {
+          "q": "Can it print on blister foil?",
+          "a": "Yes, with a fast-dry cartridge suited to coated foil. We test a sample first."
+        },
+        {
+          "q": "What is the difference between TIJ and CIJ?",
+          "a": "TIJ uses sealed cartridges and prints very sharp codes at a short distance. CIJ uses solvent ink, throws further and suits curved or non-porous items at high speed, but needs more upkeep."
+        },
+        {
+          "q": "Can one controller run two heads?",
+          "a": "Yes. Two heads can print a taller code or two sides of the same pack."
+        },
+        {
+          "q": "Does the T4 need daily cleaning?",
+          "a": "A quick wipe of the nozzle plate at shift start is enough for most lines."
+        }
+      ]
+    },
+    {
+      "slug": "h0-mini-hand-coder",
+      "title": "H0 Mini Hand Coder for Small Batch Marking | Inkvale",
+      "desc": "A palm-size manual coder for small batches and spot marking. Prints dates, LOT codes and short text on boxes, bags and labels. Available on request.",
+      "h1": "H0 Mini Hand Coder",
+      "cat": "Handheld Printer",
+      "priceNote": "Built to order. Price depends on quantity and ink.",
+      "image": "/assets/img/product-h0-mini-hand-coder.svg",
+      "details": "<p>The H0 is our smallest coder. It fits in one hand and prints short codes such as a date, a LOT number or a two-line batch reference. It is meant for small producers, sample rooms and anyone who needs to mark a few hundred items a day without setting up a line.</p>\n<p>We build the H0 in small runs, so it is available on request. Tell us how many units you need and the surfaces you mark, and we will confirm lead time with your quote.</p>\n<h2>How it works</h2>\n<p>The H0 uses the same sealed thermal inkjet cartridge principle as our larger printers, in a lighter body. You set the message with a few buttons and a small display, then press the coder against the item and slide it across. A roller under the head times the print so characters stay evenly spaced.</p>\n<p>Dates move forward automatically from the built-in clock. You can set a best before offset once, and the H0 will calculate the correct date each day.</p>\n<p>The cartridge clicks in from the side and lasts for thousands of short codes. When print starts to fade, a fresh cartridge restores full quality in seconds. Between jobs, a snap-on cap keeps the nozzles from drying out, so the coder is ready the next time someone picks it up, even after a few days on the shelf.</p>\n<h2>Key features</h2>\n<ul>\n<li><strong>Palm-size body</strong> that fits in a drawer or apron pocket.</li>\n<li><strong>Up to three lines</strong> of text, dates or counters.</li>\n<li><strong>Automatic date offsets</strong> for best before and EXP codes.</li>\n<li><strong>Sealed cartridge</strong> with no ink to pour or spill.</li>\n<li><strong>Rechargeable battery</strong> that charges over USB.</li>\n<li><strong>Simple button controls</strong> that take minutes to learn.</li>\n</ul>\n<h2>Where it fits</h2>\n<p>Bakeries, small food producers, labs and workshops use the H0 to mark boxes, paper bags, labels and sample pouches. Because it is so light, staff can carry it to the goods instead of bringing goods to a table. It is also handy in a warehouse for adding a LOT code to a few cartons, or for reprinting a code that was smudged on the line.</p>\n<p>If you need logos, barcodes or taller text, choose the <a href=\"/products/h1-handheld-printer/\">H1 Handheld Inkjet Printer</a>. When daily volume grows past a few hundred items, an inline printer such as the <a href=\"/products/t4-inline-tij-printer/\">T4 Inline TIJ Printer</a> will pay off quickly.</p>\n<h2>Specifications</h2>\n<table><tr><th>Specification</th><th>Value</th></tr><tr><td>Print technology</td><td>Thermal inkjet, sealed cartridge</td></tr><tr><td>Print height</td><td>Up to 12.7 mm</td></tr><tr><td>Lines of text</td><td>1 to 3</td></tr><tr><td>Code types</td><td>Text, dates, time, counters</td></tr><tr><td>Controls</td><td>Buttons with monochrome display</td></tr><tr><td>Stored messages</td><td>Up to 20</td></tr><tr><td>Battery</td><td>Rechargeable, USB charging</td></tr><tr><td>Weight</td><td>About 0.35 kg with cartridge</td></tr><tr><td>Availability</td><td>Built to order</td></tr></table>\n<h2>What's included</h2>\n<ul>\n<li>H0 coder</li>\n<li>One ink cartridge matched to your surface</li>\n<li>USB charging cable</li>\n<li>Pouch and nozzle wipes</li>\n<li>Printed quick-start card</li>\n</ul>\n<p>Because the H0 is built to order, we always send a printed sample on your material before the build starts.</p>\n<p><a href=\"/contact-us/\">Request a sample print</a></p>",
+      "moreTitle": "Small coder, same care",
+      "more": "<p>A small batch still needs a correct code. The H0 keeps date logic in the device, so staff do not have to work out the best before date by hand each morning.</p>\n<p>It shares cartridges with our wider range, which keeps ink easy to reorder and lets you move up to the H1 later without changing suppliers.</p>",
+      "quote": "Tell us your daily volume and surfaces, and we will confirm lead time and price for the H0.",
+      "why": [
+        {
+          "t": "Sample before build",
+          "d": "You see a printed code on your own material before we start production."
+        },
+        {
+          "t": "Shared cartridges",
+          "d": "The H0 uses the same ink family as our other printers."
+        },
+        {
+          "t": "Clear lead times",
+          "d": "We confirm a build date with your quote and keep you posted."
+        },
+        {
+          "t": "Easy upgrade path",
+          "d": "Move to the H1 or T4 later and keep the same ink supplier."
+        },
+        {
+          "t": "Direct support",
+          "d": "Questions go straight to the team that builds the coder."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Why is the H0 only available on request?",
+          "a": "We build it in small runs to match demand, which keeps quality checks tight and stock waste low."
+        },
+        {
+          "q": "How long is the lead time?",
+          "a": "It depends on the build schedule. We confirm a date with every quote."
+        },
+        {
+          "q": "Can it print barcodes?",
+          "a": "No. For barcodes and logos, use the <a href=\"/products/h1-handheld-printer/\">H1 Handheld Inkjet Printer</a>."
+        },
+        {
+          "q": "What surfaces work best?",
+          "a": "Paper, board, uncoated labels and wood work with standard ink. We test coated surfaces before you order."
+        }
+      ]
+    },
+    {
+      "slug": "c3-conveyor-coding-station",
+      "title": "C3 Conveyor Coding Station, Ready to Run | Inkvale",
+      "desc": "A stainless belt conveyor, sensor, encoder and coder delivered as one tested station. Plug it in, load a message and start coding the same day.",
+      "h1": "C3 Conveyor Coding Station",
+      "cat": "Coding Machine",
+      "priceNote": "Price depends on belt length, width and printer choice.",
+      "image": "/assets/img/product-c3-conveyor-coding-station.svg",
+      "details": "<p>The C3 is a complete coding station: a stainless belt conveyor, a product sensor, an encoder and a printer, built and tested together as one unit. It suits teams that pack by hand today and want consistent machine-printed codes without buying and integrating separate parts.</p>\n<p>Operators place products on the belt at one end and pick them up, coded, at the other. The C3 handles spacing, timing and print position. Everything is wired, adjusted and checked in our workshop before it leaves.</p>\n<h2>How it works</h2>\n<p>A geared motor drives the belt at a speed you set on the control panel. Side guides keep each product in line with the print head. As an item reaches the sensor, the printer fires, and the encoder on the belt keeps characters the right width if you change speed.</p>\n<p>You choose the printer when you order. A <a href=\"/products/t4-inline-tij-printer/\">T4 Inline TIJ Printer</a> suits cartons, labels and flat packs. A <a href=\"/products/b200-batch-coder/\">B200 Inline Batch Coder</a> suits bottles, pouches and mixed materials. Either way, the station arrives with the head mounted and aligned.</p>\n<p>The control panel sits at the operator end of the frame. It carries the belt speed dial, a start and stop switch, and the emergency stop. The printer controller mounts on an arm beside it, so one person can load products, watch the code and change jobs without walking around the station.</p>\n<h2>Key features</h2>\n<ul>\n<li><strong>One tested unit</strong> with conveyor, sensor, encoder and printer pre-wired.</li>\n<li><strong>Stainless steel frame</strong> that cleans easily and resists corrosion.</li>\n<li><strong>Variable belt speed</strong> with a simple dial control.</li>\n<li><strong>Adjustable side guides</strong> for different pack widths.</li>\n<li><strong>Height-adjustable legs</strong> to match your packing table.</li>\n<li><strong>Locking castors</strong> so the station can move between rooms.</li>\n<li><strong>Emergency stop</strong> within easy reach of the operator.</li>\n</ul>\n<h2>Where it fits</h2>\n<p>The C3 works well in small and mid-sized packing rooms, contract packers, and plants adding a second product range. It is common to see it coding cartons before sealing, pouches after filling, or jars and tubs before labelling. Because it is mobile, one station can serve several packing areas across a week.</p>\n<p>It can also sit after the <a href=\"/products/r2-roll-rewinder/\">R2 Roll Rewinder</a> or ahead of a case packer as a simple, separate coding step.</p>\n<h2>Specifications</h2>\n<table><tr><th>Specification</th><th>Value</th></tr><tr><td>Frame</td><td>Stainless steel</td></tr><tr><td>Belt length</td><td>1.5 m, 2 m or 3 m</td></tr><tr><td>Belt width</td><td>150 mm to 300 mm</td></tr><tr><td>Belt speed</td><td>Variable, about 5 to 40 m/min</td></tr><tr><td>Working height</td><td>Adjustable, about 750 to 950 mm</td></tr><tr><td>Printer options</td><td>T4 Inline TIJ Printer or B200 Inline Batch Coder</td></tr><tr><td>Sensing</td><td>Photo sensor plus belt encoder</td></tr><tr><td>Guides</td><td>Adjustable side rails</td></tr><tr><td>Power</td><td>Single-phase mains supply</td></tr></table>\n<h2>What's included</h2>\n<ul>\n<li>Assembled conveyor with motor, controls and emergency stop</li>\n<li>Chosen printer, mounted and aligned</li>\n<li>Sensor and encoder, wired and tested</li>\n<li>Starter ink or cartridges</li>\n<li>Delivery, positioning and operator training</li>\n</ul>\n<p>Before dispatch we run your sample products through the station and send you photos of the coded result.</p>\n<p><a href=\"/contact-us/\">Request a sample print</a></p>",
+      "moreTitle": "Skip the integration work",
+      "more": "<p>Buying a conveyor from one supplier and a coder from another often means a week of brackets, cables and guesswork. The C3 removes that step. You receive one station that has already printed on your products.</p>\n<p>If your packs change later, the guides and head mount adjust without new parts in most cases.</p>",
+      "quote": "Send us your product sizes and daily volume, and we will quote a C3 station with the right belt and printer.",
+      "why": [
+        {
+          "t": "Built and tested",
+          "d": "Every station runs your sample products in our workshop before delivery."
+        },
+        {
+          "t": "Right printer choice",
+          "d": "We recommend TIJ or batch coding based on your actual packs."
+        },
+        {
+          "t": "Single supplier",
+          "d": "Conveyor, printer and support all come from one team."
+        },
+        {
+          "t": "Delivered and placed",
+          "d": "We bring the station in, position it and train your operators."
+        },
+        {
+          "t": "Easy to extend",
+          "d": "Add a reject unit or second print head later as your needs grow."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can I use the C3 with my own printer?",
+          "a": "Often, yes. Send us the model and mounting details and we will confirm."
+        },
+        {
+          "q": "How long does delivery take?",
+          "a": "Lead time depends on belt size and printer choice. We confirm it with your quote."
+        },
+        {
+          "q": "Can it handle round bottles?",
+          "a": "Yes, with guide rails set to hold the bottle steady and a B200 head for curved surfaces."
+        },
+        {
+          "q": "Is it easy to clean?",
+          "a": "The stainless frame and belt can be wiped down. The printer and controls are splash resistant."
+        }
+      ]
+    },
+    {
+      "slug": "r2-roll-rewinder",
+      "title": "R2 Roll Rewinder for Labels, Film and Paper | Inkvale",
+      "desc": "A roll-to-roll rewinder for label, film and paper webs, with steady tension, length counting and an optional print head for overprinting LOT and EXP codes.",
+      "h1": "R2 Roll Rewinder",
+      "cat": "Rewinding Machine",
+      "priceNote": "Price depends on web width and print head option.",
+      "image": "/assets/img/product-r2-roll-rewinder.svg",
+      "details": "<p>The R2 unwinds one roll and rewinds it onto another, with steady tension and an accurate count. It handles label stock, film and paper webs. With an optional print head, it overprints codes onto rolls before they reach your packing line.</p>\n<p>That last use is the one most customers buy it for. Instead of coding each pack on the line, you print LOT, MFG and EXP details onto the label roll in a quiet corner, then load the coded roll onto your labeller.</p>\n<h2>How it works</h2>\n<p>The full roll sits on the unwind shaft. The web passes over guide rollers, past an optional sensor and print head, and onto the rewind shaft. A motor drives the rewind side, while a brake on the unwind side holds tension so the web stays flat and tracks straight.</p>\n<p>When the print head is fitted, a gap sensor detects each label and triggers the print in the same spot every time. A counter tracks labels or length, and the R2 can stop at a set count to build smaller rolls.</p>\n<p>Setting up a new roll takes a few minutes. Slide the roll onto the unwind shaft, thread the web along the marked path, tape it to an empty core and set the tension dial for the material. A short test run confirms that the web tracks straight and the code lands in the right place before you run the full roll.</p>\n<h2>Key features</h2>\n<ul>\n<li><strong>Adjustable tension</strong> for thin film, paper or heavy label stock.</li>\n<li><strong>Label and length counter</strong> with stop at a set value.</li>\n<li><strong>Optional print head</strong> for overprinting codes on rolls.</li>\n<li><strong>Gap sensor</strong> for accurate print position on die-cut labels.</li>\n<li><strong>Interchangeable core adapters</strong> for common core sizes.</li>\n<li><strong>Forward and reverse winding</strong> to change roll direction.</li>\n<li><strong>Bench-top frame</strong> that fits on a standard work table.</li>\n</ul>\n<h2>Where it fits</h2>\n<p>Food, cosmetic and pharma producers use the R2 to pre-code label rolls in small batches. Label converters use it to inspect, count and split rolls. Warehouses use it to rewind returned rolls or change winding direction for a different labeller.</p>\n<p>For overprinting, we usually fit a <a href=\"/products/t4-inline-tij-printer/\">T4 Inline TIJ Printer</a> head, which gives sharp codes on paper and coated labels. If you code finished packs instead of labels, look at the <a href=\"/products/c3-conveyor-coding-station/\">C3 Conveyor Coding Station</a>.</p>\n<h2>Specifications</h2>\n<table><tr><th>Specification</th><th>Value</th></tr><tr><td>Web width</td><td>Up to 300 mm</td></tr><tr><td>Max roll diameter</td><td>Up to 300 mm</td></tr><tr><td>Core sizes</td><td>25 mm, 40 mm and 76 mm adapters</td></tr><tr><td>Speed</td><td>Variable, up to 60 m/min</td></tr><tr><td>Tension control</td><td>Adjustable unwind brake</td></tr><tr><td>Counting</td><td>Label count or length, with preset stop</td></tr><tr><td>Print option</td><td>T4 thermal inkjet head with gap sensor</td></tr><tr><td>Frame</td><td>Powder-coated steel, bench-top</td></tr><tr><td>Power</td><td>100 to 240 V AC, 50/60 Hz</td></tr></table>\n<h2>What's included</h2>\n<ul>\n<li>R2 rewinder with unwind and rewind shafts</li>\n<li>Core adapters for common sizes</li>\n<li>Control panel with counter</li>\n<li>Print head, bracket and gap sensor if ordered</li>\n<li>Setup guide and remote or on-site training</li>\n</ul>\n<p><a href=\"/contact-us/\">Request a sample print</a></p>",
+      "moreTitle": "Code the roll, not the line",
+      "more": "<p>Overprinting labels before they reach the line keeps your packing speed untouched. It also moves coding to a clean, calm spot where one person can check every code.</p>\n<p>When a batch changes, you load a new roll and a new message. The packing line keeps running without a stop.</p>",
+      "quote": "Share your label size, roll diameter and code layout, and we will quote the R2 with or without a print head.",
+      "why": [
+        {
+          "t": "Tested on your rolls",
+          "d": "We run and print your label stock before you place an order."
+        },
+        {
+          "t": "Print setup included",
+          "d": "Our team positions the head and gap sensor for your label layout."
+        },
+        {
+          "t": "Wide stock range",
+          "d": "Core adapters and tension settings cover most common rolls."
+        },
+        {
+          "t": "Shared consumables",
+          "d": "The print head uses the same cartridges as our T4 printer."
+        },
+        {
+          "t": "Ongoing help",
+          "d": "Call or email us any time you change label size or code format."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can the R2 print on film labels?",
+          "a": "Yes, with a fast-dry cartridge. We test your film stock first to confirm drying time."
+        },
+        {
+          "q": "Can I add the print head later?",
+          "a": "Yes. The frame has mounting points ready for a head and sensor."
+        },
+        {
+          "q": "Does it slit rolls?",
+          "a": "The standard R2 does not slit. Ask us about options if you need it."
+        },
+        {
+          "q": "What speed should I run for overprinting?",
+          "a": "Most customers run between 20 and 40 m/min, depending on code size and ink."
+        }
+      ]
+    }
+  ],
+  "posts": [
+    {
+      "slug": "tij-or-cij-which-coder-fits",
+      "title": "TIJ or CIJ? Picking the right inkjet coder for your line",
+      "metaTitle": "TIJ or CIJ? Picking the Right Inkjet Coder | Inkvale",
+      "desc": "Thermal inkjet and continuous inkjet both print codes on moving packs, but they suit different lines. A plain comparison of print quality, surfaces, upkeep and cost.",
+      "image": "/assets/img/blog-tij-vs-cij.svg",
+      "imageAlt": "Split illustration with a thermal inkjet cartridge head on the left and a continuous inkjet print head on the right, each printing a batch code",
+      "body": "<p>Most coding projects start with the same question: should we use thermal inkjet (TIJ) or continuous inkjet (CIJ)? Both print dates, batch numbers and codes onto moving products. Both are reliable when matched to the right job. The trouble starts when a line gets the wrong one, and the team spends months fighting smudged codes or blocked nozzles.</p>\n<p>This guide sets out how each technology works, where each one does well, and the questions that usually settle the choice. We also touch on laser coding, because it sometimes belongs in the conversation.</p>\n<h2>How thermal inkjet works</h2>\n<p>A TIJ print head is a sealed cartridge. Inside it sits a small ink reservoir and a nozzle plate with hundreds of tiny openings. Behind each nozzle is a resistor. When the printer sends a pulse, the resistor heats for a few microseconds, a small vapour bubble forms, and it pushes a droplet of ink out of the nozzle onto the product.</p>\n<p>Because the droplets are tiny and placed precisely, TIJ produces very sharp text, logos, barcodes and 2D codes. Resolutions of 300 to 600 dpi are common. The trade-off is distance. The droplets lose accuracy quickly once they leave the nozzle, so the product needs to pass within a few millimetres of the head.</p>\n<p>Maintenance is simple. When a cartridge runs low or print quality fades, you replace it. Because the nozzles are part of the cartridge, you get a fresh print head every time. There is no ink circuit to flush and no solvent to top up.</p>\n<h2>How continuous inkjet works</h2>\n<p>A CIJ printer works in a very different way. A pump pushes ink through a single nozzle in a steady stream. A vibrating crystal breaks that stream into a fast line of droplets. Each droplet passes a charge electrode, and the droplets needed for the code receive a charge. They then pass between deflection plates, which steer them onto the product at the right height. Uncharged droplets fly into a gutter and return to the ink system.</p>\n<p>Because the stream never stops, the nozzle stays open and the printer can fire at very high speeds. The droplets also travel further, often 10 mm or more, which means CIJ can reach recessed areas, curved bottle shoulders and the bottoms of cans.</p>\n<p>CIJ uses fast-drying solvent-based inks that bond to glass, metal, plastic, film and coated board. The cost of that flexibility is upkeep. The ink circuit needs make-up fluid to replace evaporated solvent, filters need changing, and the head needs regular cleaning. Modern machines automate much of this, but it is still more involved than a cartridge swap.</p>\n<h2>Side by side</h2>\n<table>\n<tr><th>Factor</th><th>Thermal inkjet (TIJ)</th><th>Continuous inkjet (CIJ)</th></tr>\n<tr><td>Print quality</td><td>Very sharp, up to 600 dpi</td><td>Dot-matrix style, readable but less fine</td></tr>\n<tr><td>Best surfaces</td><td>Porous and semi-porous: board, paper, labels, some coated stock</td><td>Almost any: glass, metal, plastic, film, curved items</td></tr>\n<tr><td>Throw distance</td><td>About 1 to 3 mm</td><td>Often 10 mm or more</td></tr>\n<tr><td>Line speed</td><td>Low to medium for high resolution</td><td>High, suits fast bottling and canning lines</td></tr>\n<tr><td>Print height</td><td>Usually 12.7 mm per head, can be stacked</td><td>Small character heights, typically a few millimetres</td></tr>\n<tr><td>Maintenance</td><td>Swap the cartridge</td><td>Fluid top-ups, filter changes, head cleaning</td></tr>\n<tr><td>Ink type</td><td>Water-based or fast-dry solvent cartridges</td><td>Solvent-based fluids with make-up</td></tr>\n<tr><td>Upfront cost</td><td>Lower</td><td>Higher</td></tr>\n<tr><td>Running cost</td><td>Per cartridge, easy to predict</td><td>Per litre of ink and make-up, plus service parts</td></tr>\n</table>\n<h2>Where TIJ is the better fit</h2>\n<p>TIJ makes sense when the product passes close to the head on a stable path, and the surface absorbs or holds ink well. That covers a large share of packaging work.</p>\n<ul>\n<li>Folding cartons and shipping boxes, especially when you need a 2D code for traceability.</li>\n<li>Labels, either on a labeller or overprinted on a roll before the line.</li>\n<li>Blister lidding and flat pouches with a suitable coating.</li>\n<li>Paper bags, sleeves and leaflets.</li>\n<li>Lines that change product often and want a clean, quiet coder with no solvent smell.</li>\n</ul>\n<p>Our <a href=\"/products/t4-inline-tij-printer/\">T4 Inline TIJ Printer</a> covers fixed-line TIJ work, and the <a href=\"/products/h1-handheld-printer/\">H1 Handheld Inkjet Printer</a> brings the same technology to manual jobs off the line.</p>\n<h2>Where CIJ is the better fit</h2>\n<p>CIJ is the usual answer when products are fast, curved, wet, or non-porous, or when the code needs to land on an awkward spot.</p>\n<ul>\n<li>Glass and plastic bottles on high-speed filling lines.</li>\n<li>Cans, caps and closures.</li>\n<li>Cable, pipe and extrusions that run continuously.</li>\n<li>Products with condensation or light oil on the surface.</li>\n<li>Recessed or uneven areas the head cannot get close to.</li>\n</ul>\n<p>Where a line needs high speed and broad surface coverage but the team wants simpler handling, an inline batch coder with a closed ink system, such as the <a href=\"/products/b200-batch-coder/\">B200 Inline Batch Coder</a>, can sit between the two approaches.</p>\n<h2>Where laser fits in</h2>\n<p>Laser coders do not use ink at all. A focused beam removes a thin layer of coating or changes the colour of the surface. The result is permanent and there are no consumables to buy. Laser is strong on coated cartons, PET bottles and some films.</p>\n<p>The limits are cost, safety housings and material. A laser needs a surface that reacts well to the beam, and it cannot add colour where none exists. It is worth testing if your volumes are high and your materials suit it, but many plants find inkjet more flexible.</p>\n<h2>Questions that settle the choice</h2>\n<h3>What is the surface?</h3>\n<p>Uncoated board and paper point to TIJ. Glass, metal and most plastics point to CIJ or a solvent-based system. Coated board and labels can go either way and deserve a test print.</p>\n<h3>How close can the head get?</h3>\n<p>If the product can run within 2 or 3 mm of the head on a guide, TIJ is an option. If the product wobbles, varies in size, or the code sits in a recess, CIJ is safer.</p>\n<h3>How fast is the line?</h3>\n<p>Measure the actual line speed, not the rated speed of the filler. Then work out how long your code is. A short date at moderate speed suits TIJ. A long multi-line code on a very fast line may need CIJ.</p>\n<h3>What does the code need to do?</h3>\n<p>If you only need a readable date, both technologies work. If you need a 2D code that must scan at every step of distribution, TIJ resolution is a clear advantage on the right surface.</p>\n<h3>Who looks after it?</h3>\n<p>A team without a dedicated maintenance person often prefers TIJ, because the routine task is a cartridge swap. Plants with trained technicians can run CIJ comfortably and gain its flexibility.</p>\n<h2>Run a test before you decide</h2>\n<p>Spec sheets get you close. A test print on your real packs, at your real line speed, gets you the answer. Send us a handful of samples and a sample code such as LOT B:IV2611A with an EXP date, and we will print it on both technologies where relevant. You will see drying time, contrast and scan results before any money changes hands.</p>\n<p>The right coder is the one your team stops thinking about. Choosing it with real samples is the simplest way to get there.</p>"
+    },
+    {
+      "slug": "choosing-a-batch-coding-machine",
+      "title": "Choosing a batch coding machine: a practical checklist",
+      "metaTitle": "Choosing a Batch Coding Machine: A Checklist | Inkvale",
+      "desc": "A step-by-step checklist for choosing a batch coding machine: surfaces, line speed, code content, mounting, data, upkeep and the true cost of running it.",
+      "image": "/assets/img/blog-choose-batch-coder.svg",
+      "imageAlt": "Three coding machine silhouettes, a handheld printer, an inline printer and a conveyor station, beside a checklist with ticked boxes",
+      "body": "<p>A batch coding machine looks like a simple purchase. It prints a date and a batch number. In practice, the wrong choice shows up quickly: codes that rub off in transit, a line that slows down for the printer, or an operator who spends twenty minutes every morning getting it to start.</p>\n<p>This checklist walks through the questions we ask every customer before we suggest a machine. Work through them in order and you will have a clear brief, whether you buy from us or someone else.</p>\n<h2>1. Write down exactly what you need to print</h2>\n<p>Start with the code itself. List every field and its format. A typical code might read:</p>\n<ul>\n<li>LOT or batch reference, for example B:IV2611A</li>\n<li>MFG date</li>\n<li>EXP or best before date</li>\n<li>Retail price, if your packs carry one</li>\n<li>A time stamp or shift code</li>\n<li>A barcode or 2D code for traceability</li>\n</ul>\n<p>Note how many lines this takes and the smallest character height that is still legible on your pack. The answer affects print head size, resolution and line speed limits. A two-line date is a very different job from a four-line code with a 2D symbol.</p>\n<h2>2. Know your surfaces</h2>\n<p>Ink has to stick to the material, dry fast enough and survive handling. Gather samples of every material you plan to code, including the awkward ones.</p>\n<ul>\n<li><strong>Porous:</strong> uncoated board, kraft paper, wood. Water-based inks work well.</li>\n<li><strong>Semi-porous:</strong> coated board, matt labels. Usually fine with the right cartridge.</li>\n<li><strong>Non-porous:</strong> film, glass, metal, glossy plastic. Needs a fast-dry solvent ink.</li>\n</ul>\n<p>Also note colour. Dark materials may need a pigmented ink to show up. Surfaces with condensation, oil or dust need extra attention.</p>\n<h2>3. Measure the line, not the brochure</h2>\n<p>Measure how fast products move past the point where you want to code. Use a stopwatch and a tape if that is all you have. Then note:</p>\n<ul>\n<li>Products per minute and the gap between them</li>\n<li>Whether the line stops and starts during the shift</li>\n<li>How steady the product is as it passes</li>\n<li>Whether products vary in height or width</li>\n</ul>\n<p>Lines that speed up and slow down need an encoder so the printer can match the belt. Without one, codes stretch or squash as speed changes.</p>\n<h2>4. Decide where the code goes</h2>\n<p>Pick the exact spot on the pack. Top, side, bottom or a flap. Then check whether the print head can get there. Thermal inkjet heads need the product within a few millimetres. Continuous inkjet heads can throw further. A curved bottle shoulder or a recessed base will narrow your options.</p>\n<p>Check physical space too. Some lines have room for a bracket on one side only. Measure clearances and take photos before you talk to suppliers.</p>\n<h2>5. Pick the right machine type</h2>\n<p>Once you know the code, surface, speed and position, the machine type usually becomes obvious.</p>\n<table>\n<tr><th>Situation</th><th>Machine type</th><th>Example</th></tr>\n<tr><td>Low volume, items on pallets or tables</td><td>Handheld inkjet</td><td><a href=\"/products/h1-handheld-printer/\">H1 Handheld Inkjet Printer</a></td></tr>\n<tr><td>Very small batches, short codes</td><td>Mini hand coder</td><td><a href=\"/products/h0-mini-hand-coder/\">H0 Mini Hand Coder</a></td></tr>\n<tr><td>Steady line, cartons or labels, sharp 2D codes</td><td>Inline thermal inkjet</td><td><a href=\"/products/t4-inline-tij-printer/\">T4 Inline TIJ Printer</a></td></tr>\n<tr><td>Fast line, mixed or curved packs</td><td>Inline batch coder</td><td><a href=\"/products/b200-batch-coder/\">B200 Inline Batch Coder</a></td></tr>\n<tr><td>No conveyor yet, manual packing</td><td>Complete coding station</td><td><a href=\"/products/c3-conveyor-coding-station/\">C3 Conveyor Coding Station</a></td></tr>\n<tr><td>Labels coded before they reach the line</td><td>Rewinder with print head</td><td><a href=\"/products/r2-roll-rewinder/\">R2 Roll Rewinder</a></td></tr>\n</table>\n<h2>6. Think about data and changeovers</h2>\n<p>Ask how messages will be created and changed. A good coder lets you store templates, lock fields that should not change, and update dates and counters automatically. That removes most human error.</p>\n<p>If you run many products, check how quickly an operator can switch jobs. If you need serial numbers or want to send jobs from a central system, confirm the printer has the right connection and that someone can set it up.</p>\n<h3>Questions to ask a supplier</h3>\n<ul>\n<li>Can the printer calculate best before dates from the MFG date?</li>\n<li>Can I lock a message so operators only change the batch number?</li>\n<li>What happens to the code if the line stops mid-print?</li>\n<li>How does the printer warn us before ink runs out?</li>\n</ul>\n<h2>7. Look honestly at maintenance</h2>\n<p>Every coder needs some care. The question is how much, and who will do it. Cartridge-based printers need little beyond a wipe and a swap. Systems with an ink circuit need filter changes, fluid top-ups and periodic service.</p>\n<p>Be realistic about your team. If nobody on site is comfortable opening a print head, choose a machine with simple, tool-free upkeep and a supplier who visits.</p>\n<h2>8. Work out the real running cost</h2>\n<p>The purchase price is only part of the picture. Ask for an estimate based on your actual code and volume. Include:</p>\n<ul>\n<li>Ink or cartridges per month</li>\n<li>Make-up fluid or cleaning supplies</li>\n<li>Spare parts such as filters and sensors</li>\n<li>Service visits</li>\n<li>Downtime if the printer stops</li>\n</ul>\n<p>A cheaper machine that stops the line twice a week will cost more than a well-matched one that just runs.</p>\n<h2>9. Insist on a sample print</h2>\n<p>Any supplier can describe a printer. Fewer will print your code on your packs before you order. Ask for samples printed at your line speed, then handle them. Rub the code with a thumb, leave a pack in a chiller, stack a few cartons and slide them apart. If the code survives, you are close to a decision.</p>\n<h2>10. Plan the install and training</h2>\n<p>Finally, ask who installs the machine, who sets up the first jobs, and who trains your operators. A coder that arrives in a box with a manual will take longer to bring into service than one installed and handed over by an engineer. Agree on a date, a contact person and what support looks like after the first month.</p>\n<h2>A short summary</h2>\n<p>Write down the code. Collect your materials. Measure the line. Mark the position. Then match the machine type, check data and upkeep, and test on real packs. Following these steps in order turns a confusing catalogue into a short list of one or two machines.</p>\n<p>If you want a second pair of eyes on your brief, send it to us with a few sample packs. We will reply with a recommendation and a test print you can hold in your hand.</p>"
+    }
+  ],
+  "legal": {
+    "terms-of-supply": {
+      "title": "Terms of Supply",
+      "metaTitle": "Terms of Supply for Machines and Inks | Inkvale",
+      "desc": "Sample terms covering quotations, orders, delivery, installation, warranty, returns and liability for Inkvale coding machines, printers and consumables.",
+      "body": "<p><strong>Please note:</strong> Inkvale Coding Systems is a fictional company created for a design portfolio. The text on this page is sample content written to show how a page like this could look. It has no legal effect and does not form an agreement with anyone.</p>\n<p>These terms describe how Inkvale Coding Systems (\"Inkvale\", \"we\", \"us\") supplies coding machines, printers, rewinders, inks, cartridges, spare parts and related services (\"goods\" and \"services\") to business customers (\"you\"). They apply to every quotation and order unless we agree other terms with you in writing.</p>\n<h2>1. Quotations</h2>\n<p>A quotation is an offer to supply the goods and services it lists, on these terms. Unless it says otherwise, a quotation stays open for 30 days from the date shown on it. Prices in a quotation are based on the information you gave us about your line, products and codes. If that information changes, we may need to revise the quotation.</p>\n<p>Sample prints, test reports and recommendations are given in good faith to help you choose. They show how a machine performed on the samples you sent under our test conditions. Results on your own line may vary with speed, materials, environment and handling.</p>\n<h2>2. Orders</h2>\n<p>An order is accepted when we confirm it in writing, by email or on a signed order form. Our confirmation will list the goods, any installation or training, the agreed price, the payment terms and an expected delivery window.</p>\n<p>For built-to-order goods, such as the H0 Mini Hand Coder or a custom conveyor station, we may ask for a deposit before production begins. If you cancel a built-to-order item after work has started, we may keep the part of the deposit that covers costs already incurred.</p>\n<p>Consumables such as inks, cartridges and cleaning fluids are supplied from stock where available. We will tell you if an item is on back order and give a realistic date.</p>\n<h2>3. Delivery</h2>\n<p>We will deliver to the address on your order. Delivery dates are estimates. We will keep you informed if a date moves, and we will not be responsible for delays caused by events outside our reasonable control.</p>\n<p>Please check goods on arrival and tell us within 3 working days if anything is missing or visibly damaged. Photos of the packaging and the item help us resolve the issue quickly. Risk in the goods passes to you on delivery. Ownership passes to you once we have received full payment.</p>\n<h2>4. Installation</h2>\n<p>Where an order includes installation, our technician will mount, connect and set up the machine, load the first agreed messages and train the operators you nominate. You agree to provide safe access to the line, a suitable power supply, compressed air if needed, and a person who can make decisions on the day.</p>\n<p>If the site is not ready when our technician arrives, we may need to rebook the visit. We will agree a new date with you and may charge for the extra visit.</p>\n<h2>5. Warranty</h2>\n<p>New machines and printers carry a 12-month warranty from the date of installation, or from delivery if we did not install them. During this period we will repair or replace parts that fail because of a defect in materials or workmanship.</p>\n<p>The warranty does not cover consumables, wear parts such as belts, rollers and filters, or damage caused by misuse, accidents, incorrect inks, unauthorised repairs, or operation outside the conditions in the user guide. Print head cartridges are covered against defects up to their printed use-by date.</p>\n<p>To make a claim, contact us with the serial number, a description of the fault and, where possible, photos or a short video. We will try to resolve it remotely first and arrange a visit if needed.</p>\n<h2>6. Returns</h2>\n<p>Unopened consumables in their original packaging may be returned within 14 days of delivery, if they are within their shelf life. Opened inks and cartridges cannot be returned for hygiene and quality reasons, unless they are faulty.</p>\n<p>Machines can be returned only by prior agreement. Built-to-order items, and machines that have been installed and used, are not eligible for return unless they are faulty and covered by the warranty.</p>\n<h2>7. Liability</h2>\n<p>We take care to recommend the right equipment, but you remain responsible for checking that every code printed on your products is correct, legible and suitable for your market. This includes LOT numbers, MFG and EXP dates, best before dates and any retail price fields.</p>\n<p>Our total liability under any order is limited to the price paid for the goods or services in that order. We are not liable for indirect losses such as lost production, lost profit or recall costs. Nothing in these terms limits liability that cannot be limited by law.</p>\n<h2>8. Changes</h2>\n<p>We may update these terms from time to time. The version that applies to your order is the one in place on the date we confirmed it. If we make changes that affect an open order, we will tell you before they take effect.</p>\n<p>Questions about these terms can be sent to hello@inkvale.example or raised by phone on +00 123 456 7890, Mon–Sat, 09:00–18:30.</p>"
+    },
+    "privacy-policy": {
+      "title": "Privacy Policy",
+      "metaTitle": "Privacy Policy for This Demo Website | Inkvale",
+      "desc": "How this sample Inkvale website handles information. The forms on this demo site do not send or store any data, and no tracking cookies are set.",
+      "body": "<p><strong>Please note:</strong> Inkvale Coding Systems is a fictional company created for a design portfolio. The text on this page is sample content written to show how a page like this could look. It has no legal effect and does not form an agreement with anyone.</p>\n<p>This page explains how this website handles information. Because the site is a portfolio demonstration, the honest answer is short: it does not collect, send or store the details you type into it.</p>\n<h2>1. Who this policy covers</h2>\n<p>This policy covers visitors to this demonstration website for Inkvale Coding Systems. It does not describe a real business, and there is no company behind it that will contact you, sell to you or keep a record of your visit.</p>\n<h2>2. Forms on this site</h2>\n<p>The site includes a contact form, quote requests and sample print requests so that the design looks and behaves like a real business website. These forms are for display only.</p>\n<ul>\n<li>When you press submit, the form shows a confirmation message in your browser.</li>\n<li>Nothing you enter is sent to a server, an email inbox or any third party.</li>\n<li>Nothing you enter is saved once you leave or reload the page.</li>\n</ul>\n<p>Please do not enter real personal or business details. Test text such as a made-up name and the address hello@inkvale.example works just as well.</p>\n<h2>3. Cookies and tracking</h2>\n<p>This site does not set advertising or tracking cookies, and it does not use analytics tools to build a profile of visitors. Your browser may keep a small amount of data, such as a preference for light or dark mode, on your own device. You can clear it at any time through your browser settings.</p>\n<h2>4. Hosting and server logs</h2>\n<p>Like any website, this one is served by a hosting provider. That provider may keep short-term technical logs, such as IP addresses and the pages requested, to keep the service secure and working. These logs are handled under the hosting provider's own policies. They are not used by the site author to identify or contact visitors.</p>\n<h2>5. Links to other pages</h2>\n<p>Internal links take you to other pages on this demo site. If the site ever links to an external page, that page will have its own privacy practices, and this policy will not apply there.</p>\n<h2>6. Children</h2>\n<p>This site is a design sample about industrial equipment. It is not aimed at children and does not knowingly collect information from anyone.</p>\n<h2>7. If this were a real business</h2>\n<p>A real version of this policy would explain what data is collected through enquiries, why it is needed, how long it is kept, who it is shared with, and how people can ask to see, correct or delete it. It would also name a contact for privacy questions. Those sections are left as an outline here because no real data is involved.</p>\n<h2>8. Changes</h2>\n<p>This sample policy may be edited as the portfolio site changes. The current version is always the one shown on this page.</p>\n<p>If you have a question about how this demo site works, you can use the sample contact details on the contact page. Messages will not be delivered, because the address is a placeholder.</p>"
+    }
+  }
+}
